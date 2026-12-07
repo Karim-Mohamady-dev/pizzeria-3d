@@ -1,1 +1,175 @@
-{"about":{"f1":{"desc":"Real flame, real char, real flavour.","title":"Wood-fired oven"},"f2":{"desc":"Dough, sauce and mozzarella made daily.","title":"Fresh every morning"},"f3":{"desc":"Hot at your door in about 25 minutes.","title":"Fast delivery"},"text":"Every pizza starts as a ball of dough, proved for 24 hours and stretched by hand. Our oven runs at 450°C, so a pizza goes from raw to blistered and bubbling in about 90 seconds.","title":"Fired fast, made with care"},"build":{"addToCart":"Add my pizza to cart","baseLabel":"Choose your base","bases":{"classic":{"desc":"Hand-stretched, soft inside, crisp outside.","name":"Classic"},"stuffed":{"desc":"Mozzarella-stuffed crust, golden and gooey.","name":"Stuffed Crust"},"thin":{"desc":"Cracker-thin base, extra crunch.","name":"Thin & Crispy"}},"clear":"Clear toppings","noToppings":"No toppings yet — pick some above.","subtitle":"Start with a base, pile on the toppings, and watch your pizza come together.","title":"Build your own","toppingsLabel":"Your toppings","totalLabel":"Total","yourPizza":"Your pizza"},"cart":{"added":"Added to cart","base":"Base","checkout":"Checkout — demo","close":"Close cart","delivery":"Delivery","demoNote":"Demo checkout — no real order or payment is made.","empty":"Your cart is empty.","emptyCta":"Browse the menu","free":"Free","remove":"Remove item","size":"Size","subtotal":"Subtotal","title":"Your cart","toppings":"Toppings","total":"Total"},"common":{"demoBadge":"Demo"},"footer":{"demo":"Demo restaurant — no real orders or payments.","hours":"Open daily, 11:00 – 23:00","note":"All prices, menus and orders on this page are demo data.","tagline":"Hot. Fresh. Irresistible."},"header":{"brand":"PIZZERIA","cart":"Cart","language":"العربي","navAbout":"About","navBuild":"Build your own","navMenu":"Menu"},"hero":{"ctaBuild":"Build your own","ctaMenu":"Order now","doughLabel":"Fresh dough, rolled daily","eyebrow":"Wood-fired • Since 2012","statFreshLabel":"Made fresh to order","statFreshValue":"100%","statRatingLabel":"From 12,400 reviews","statRatingValue":"4.9 / 5","statTimeLabel":"Average delivery","statTimeValue":"25 min","subtitle":"Hand-stretched dough, San Marzano tomatoes and mozzarella pulled fresh every morning — baked in 90 seconds and delivered still bubbling.","tagline":"Hot. Fresh. Irresistible.","title":"PIZZERIA"},"menu":{"addToCart":"Add to cart","pizzas":{"bbqChicken":{"desc":"Smoky BBQ chicken, red onion, sweetcorn and melted cheddar.","name":"BBQ Chicken"},"diavola":{"desc":"Spicy salami, jalapeño, chilli flakes and hot honey. Not for the faint-hearted.","name":"Spicy Diavola"},"fourCheese":{"desc":"Mozzarella, gorgonzola, parmesan and goat cheese with a honey drizzle.","name":"Four Cheese"},"margherita":{"desc":"San Marzano tomato, fior di latte mozzarella, fresh basil and olive oil.","name":"Margherita"},"pepperoni":{"desc":"Double pepperoni, mozzarella, tomato sauce and a touch of chilli honey.","name":"Pepperoni"},"veggie":{"desc":"Mushrooms, peppers, red onion, olives and sweetcorn on tomato sauce.","name":"Veggie Supreme"}},"subtitle":"Six house favourites, baked to order. Pick a size — the price updates live.","title":"The menu"},"sizes":{"l":"Large","label":"Size","m":"Medium","s":"Small"},"toppings":{"each":"each","items":{"basil":{"name":"Fresh basil"},"cheese":{"name":"Extra cheese"},"jalapeno":{"name":"Jalapeño"},"mushrooms":{"name":"Mushrooms"},"olives":{"name":"Black olives"},"onions":{"name":"Red onions"},"pepperoni":{"name":"Pepperoni"},"peppers":{"name":"Bell peppers"}},"subtitle":"Tap to add or remove — the pizza and the total update instantly.","title":"Toppings"},"tracker":{"demoLabel":"Demo tracking","newOrder":"Start a new order","order":"Order","stepDesc":{"baking":"In the wood-fired oven.","delivered":"Enjoy your pizza!","onItsWay":"Your rider is on the road.","ordered":"We received your order.","preparing":"Stretching the dough and adding toppings."},"steps":{"baking":"Baking","delivered":"Delivered","onItsWay":"On its way","ordered":"Ordered","preparing":"Preparing"},"subtitle":"Live demo — each step advances automatically.","title":"Track your order"}}
+{
+  "nav": {
+    "links": [
+      "Menu",
+      "The oven",
+      "Find us"
+    ],
+    "cta": "Book a table",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "kicker": "Heliopolis · Cairo",
+    "title": "Wood, fire, ninety seconds.",
+    "subtitle": "One oven, one dough recipe, eight pizzas. Forno 33 bakes at 480 °C and refuses to add a ninth pizza to the menu.",
+    "meta": [
+      "Open 13:00 – 23:30",
+      "Eight pizzas",
+      "No delivery, no exceptions"
+    ],
+    "cta": "See the eight",
+    "photoAlt": "A pizza coming out of a wood-fired oven"
+  },
+  "marquee": {
+    "items": [
+      "480 °C",
+      "90 seconds",
+      "48-hour dough",
+      "Eight pizzas",
+      "One oven",
+      "Heliopolis"
+    ]
+  },
+  "menu": {
+    "eyebrow": "The eight",
+    "title": "Everything we make",
+    "intro": "The dough is mixed Monday and Thursday and rests 48 hours. When the mozzarella runs out, the pizza comes off the board.",
+    "items": [
+      {
+        "name": "Marinara",
+        "desc": "Tomato, garlic, oregano, olive oil. No cheese.",
+        "price": "EGP 180"
+      },
+      {
+        "name": "Margherita",
+        "desc": "San Marzano, fior di latte, basil.",
+        "price": "EGP 230"
+      },
+      {
+        "name": "Diavola",
+        "desc": "Spicy salami, chilli honey, mozzarella.",
+        "price": "EGP 290"
+      },
+      {
+        "name": "Bianca",
+        "desc": "Ricotta, garlic, lemon zest, black pepper.",
+        "price": "EGP 260"
+      },
+      {
+        "name": "Funghi",
+        "desc": "Mushrooms, taleggio, thyme.",
+        "price": "EGP 285"
+      },
+      {
+        "name": "Rucola",
+        "desc": "Prosciutto, rocket, parmesan, after the oven.",
+        "price": "EGP 320"
+      },
+      {
+        "name": "Nduja",
+        "desc": "Nduja, stracciatella, basil oil.",
+        "price": "EGP 310"
+      },
+      {
+        "name": "Nutella pie",
+        "desc": "The only sweet one. Dough, Nutella, sea salt.",
+        "price": "EGP 160"
+      }
+    ],
+    "note": "Eight pizzas, and that is the menu. Sides: olives, focaccia, burrata."
+  },
+  "story": {
+    "eyebrow": "The oven",
+    "title": "Built in Naples, shipped in pieces, rebuilt in Heliopolis",
+    "body": "The oven arrived in forty crates in 2021 and took eleven days to assemble with a mason who had never built one. It has been lit every day since except for two.",
+    "body2": "We bake at 480 °C for ninety seconds. Any longer and the base dries; any hotter and the top burns before the middle sets. That is the whole craft.",
+    "signature": "Hassan El-Sayed",
+    "role": "Pizzaiolo and co-owner",
+    "photoAlt": "The dome of a wood-fired oven with flames inside",
+    "caption": "The oven, lit at 11:40 every morning"
+  },
+  "gallery": {
+    "eyebrow": "The room",
+    "title": "Twenty-two seats and a counter",
+    "items": [
+      {
+        "caption": "The counter"
+      },
+      {
+        "caption": "Dough, 48 hours"
+      },
+      {
+        "caption": "Oven, 480 °C"
+      },
+      {
+        "caption": "The corner table"
+      }
+    ]
+  },
+  "visit": {
+    "eyebrow": "Find us",
+    "title": "Baghdad Street, Heliopolis",
+    "addressLabel": "Address",
+    "address": "14 Baghdad St, Heliopolis, Cairo",
+    "hoursLabel": "Hours",
+    "hours": [
+      {
+        "day": "Monday – Thursday",
+        "time": "13:00 – 23:30"
+      },
+      {
+        "day": "Friday – Saturday",
+        "time": "13:00 – 00:30"
+      },
+      {
+        "day": "Sunday",
+        "time": "closed"
+      }
+    ],
+    "phoneLabel": "Phone",
+    "phone": "+20 2 2417 8833",
+    "note": "Walk-ins only after 20:00. No delivery, no takeaway on Fridays."
+  },
+  "reserve": {
+    "eyebrow": "Tables",
+    "title": "Book up to two weeks ahead",
+    "body": "Twenty-two seats, two sittings a night. Tell us the night and how many, and we will confirm by phone within the hour.",
+    "note": "No deposit. Cancel by 17:00 the same day."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email or phone",
+    "message": "Night, time and how many",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "Friday, 21:00, four people",
+    "submit": "Request a table",
+    "success": "Request sent. We confirm by phone within the hour.",
+    "error": "Check the name and contact, then send again."
+  },
+  "footer": {
+    "blurb": "Forno 33 is a twenty-two seat pizzeria in Heliopolis with one wood oven, eight pizzas and a 48-hour dough.",
+    "links": [
+      "Menu",
+      "The oven",
+      "Find us",
+      "Instagram"
+    ],
+    "copyright": "© 2026 Forno 33, Cairo",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "FORNO 33 — Wood, fire, ninety seconds.",
+    "description": "One oven, one dough recipe, eight pizzas. Forno 33 bakes at 480 °C and refuses to add a ninth pizza to the menu."
+  }
+}
